@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/jaexmachine/geoai-subsidence-forecaster"><img src="./assets/subsidence.svg" width="32%" alt="Coastal subsidence: mapping where Metro Manila is sinking. In progress." /></a>
   <a href="https://github.com/jaexmachine/deallens-marketplace-assistant"><img src="./assets/deallens.svg" width="32%" alt="DealLens: a Chrome extension that checks if a secondhand listing is a good deal." /></a>
-  <a href="https://jae-hyun-portfolio.vercel.app/projects/canvas-lms-scraper"><img src="./assets/canvas.svg" width="32%" alt="Canvas scraper: Python automation that turns course pages into searchable data." /></a>
+<a href="https://github.com/jaexmachine/recall-loop"><img src="./assets/recall-loop.svg" width="32%" alt="Recall Loop: helping you remember what you study." /></a>
 </p>
 
 I study Computer Science, specializing in AI, at FEU Institute of Technology in Manila. I'm currently leading research on land subsidence in the CAMANAVA corridor.
