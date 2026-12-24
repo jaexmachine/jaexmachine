@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jae Hyun Tukushima</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#060F1C;font-family:Helvetica,Arial,sans-serif}
+main{max-width:960px;margin:auto}
+.hero{position:relative;height:380px;border-radius:12px;overflow:hidden;background:#0B1C33}
+.hero canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.hero div{position:absolute;left:32px;right:24px;top:28px;pointer-events:none;color:#F4EEDF}
+h1{margin:0;font-size:clamp(26px,6vw,46px);letter-spacing:-.02em}
+.hero p{margin:6px 0;font-size:17px;color:#B9C2CF}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+.card{border-radius:12px;padding:18px}
+.card a{color:inherit;font-size:19px;font-weight:700}
+.card p{margin:6px 0 0;font-size:14px;line-height:1.4}
+.art{height:110px;margin-bottom:14px;position:relative}
+.tiles{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;touch-action:pan-y}
+.tiles i{background:#0B1C33;opacity:.15}
+.bar{position:absolute;height:7px;border-radius:4px;transition:all .6s}
+input{width:100%;margin:14px 0;accent-color:#E66B56}
+button{background:#F4EEDF;color:#0B1C33;border:0;border-radius:8px;padding:8px 13px;font-size:14px;cursor:pointer}
+footer{margin-top:20px;color:#B9C2CF}
+footer a{color:#F4EEDF;margin-right:16px}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+  <canvas id="sky" tabindex="0" role="img" aria-label="Black hole bending lines of space. Drag it or use the arrow keys."></canvas>
+  <div><h1>Jae Hyun Tukushima</h1><p>I turn messy data into tools people can use. Drag the black hole.</p></div>
+</div>
+<div class="cards">
+  <div class="card" style="background:#E66B56;color:#0B1C33">
+    <div class="art tiles" id="tiles"></div>
+    <a href="https://github.com/jaexmachine/geoai-subsidence-forecaster">Coastal subsidence</a>
+    <p>Move across the tiles to sink the ground.</p>
+  </div>
+  <div class="card" style="background:#F4EEDF;color:#0B1C33">
+    <div class="art">
+      <label for="price">Asking price: <b id="amt"></b></label>
+      <input id="price" type="range" min="3000" max="12000" step="100" value="6500">
+      <b id="say" aria-live="polite"></b>
+    </div>
+    <a href="https://github.com/jaexmachine/deallens-marketplace-assistant">DealLens</a>
+    <p>Slide the price. Made-up average: ₱8,000.</p>
+  </div>
+  <div class="card" style="background:#1F4E5F;color:#F4EEDF">
+    <div class="art" id="bars"></div>
+    <a href="https://jae-hyun-portfolio.vercel.app/projects/canvas-lms-scraper">Canvas scraper</a>
+    <p><button id="sort">Sort the data</button></p>
+  </div>
+</div>
+<footer><a href="https://jae-hyun-portfolio.vercel.app/">Portfolio</a><a href="https://github.com/jaexmachine">GitHub</a><a href="mailto:18jaehyun05@gmail.com">Email</a></footer>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),c=$('sky'),g=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,max)=>Math.max(20,Math.min(max-20,v));
+let W=0,H=380,x=0,y=230,tx=0,ty=230,down=false,idleAt=0;
+const stars=Array.from({length:120},()=>[Math.random(),Math.random(),Math.random()*1.3+.4]);
+
+function size(){
+  const d=devicePixelRatio||1;
+  W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;
+  g.setTransform(d,0,0,d,0,0);
+  if(!x)x=tx=W*.7;
+}
+function bend(px,py){
+  const dx=x-px,dy=y-py,k=5200/(dx*dx+dy*dy+5200);
+  return[px+dx*k,py+dy*k,k];
+}
+function draw(){
+  g.globalAlpha=1;g.fillStyle='#0B1C33';g.fillRect(0,0,W,H);
+  g.fillStyle='#F4EEDF';g.globalAlpha=.6;
+  for(const s of stars){const p=bend(s[0]*W,s[1]*H);g.beginPath();g.arc(p[0],p[1],s[2],0,7);g.fill()}
+  for(let ly=130;ly<H;ly+=14){
+    let a=bend(0,ly);
+    for(let lx=8;lx<=W+8;lx+=8){
+      const b=bend(lx,ly),k=b[2];
+      g.globalAlpha=Math.min(1,.25+k*1.5);
+      g.strokeStyle=k>.3?'#E66B56':k>.14?'#F2A48F':'#F4EEDF';
+      g.lineWidth=1+k*1.5;
+      g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
+      a=b;
+    }
+  }
+  g.globalAlpha=1;
+  const ring=end=>{g.strokeStyle='#E66B56';g.lineWidth=5;g.beginPath();g.ellipse(x,y,50,14,-.25,0,end);g.stroke()};
+  ring(7);
+  g.fillStyle='#02050B';g.beginPath();g.arc(x,y,27,0,7);g.fill();
+  g.strokeStyle='#F2A48F';g.lineWidth=2;g.stroke();
+  ring(Math.PI);
+}
+function move(e){
+  const r=c.getBoundingClientRect();
+  tx=clamp(e.clientX-r.left,W);ty=clamp(e.clientY-r.top,H);
+}
+c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);c.style.cursor='grabbing';move(e)};
+c.onpointermove=e=>{if(down)move(e)};
+c.onpointerup=c.onpointercancel=()=>{down=false;c.style.cursor='grab';idleAt=performance.now()+3000};
+c.onkeydown=e=>{
+  const m={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];
+  if(m){e.preventDefault();tx=clamp(tx+m[0],W);ty=clamp(ty+m[1],H);idleAt=performance.now()+3000}
+};
+function loop(t){
+  if(!down&&!still&&t>idleAt){tx=W*(.66+.16*Math.sin(t/2600));ty=235+36*Math.sin(t/1700)}
+  const f=down?.3:.05;
+  x+=(tx-x)*f;y+=(ty-y)*f;draw();requestAnimationFrame(loop);
+}
+addEventListener('resize',size);size();requestAnimationFrame(loop);
+
+const tl=$('tiles');
+for(let i=0;i<40;i++)tl.append(document.createElement('i'));
+function sink(px,py){
+  [...tl.children].forEach(e=>{
+    const d=Math.hypot(e.offsetLeft+e.offsetWidth/2-px,e.offsetTop+e.offsetHeight/2-py),k=Math.max(0,1-d/85);
+    e.style.opacity=.15+k*.85;e.style.transform='scale('+(1-k*.35)+')';
+  });
+}
+tl.onpointermove=tl.onpointerdown=e=>{const r=tl.getBoundingClientRect();sink(e.clientX-r.left,e.clientY-r.top)};
+sink(110,55);
+
+const pr=$('price');
+function deal(){
+  const v=+pr.value,d=Math.round((8000-v)/80);
+  $('amt').textContent='₱'+v.toLocaleString();
+  $('say').textContent=d>=50?'Suspiciously cheap':d>=10?d+'% below average':d>-10?'About average':-d+'% above average';
+}
+pr.oninput=deal;deal();
+
+const box=$('bars'),bs=[];let tidy=false;
+for(let i=0;i<12;i++){const b=document.createElement('span');b.className='bar';box.append(b);bs.push(b)}
+function place(){
+  bs.forEach((b,i)=>{
+    b.style.width='27%';
+    b.style.left=(tidy?i%3*35:Math.random()*70)+'%';
+    b.style.top=(tidy?14+Math.floor(i/3)*24:Math.random()*95)+'px';
+    b.style.transform='rotate('+(tidy?0:Math.random()*120-60)+'deg)';
+    b.style.background=tidy&&i<3?'#E66B56':'#F4EEDF';
+  });
+  $('sort').textContent=tidy?'Scatter it':'Sort the data';
+}
+$('sort').onclick=()=>{tidy=!tidy;place()};place();
+})();
+</script>
+</body>
+</html>
