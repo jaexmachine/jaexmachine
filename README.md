@@ -1,6 +1,4 @@
-<a href="https://jaexmachine.github.io/jaexmachine/"><img src="./assets/hero.svg" width="100%" alt="Jae Hyun Tukushima. I turn messy data into tools people can use. Open the interactive version." /></a>
-
-<p align="center"><a href="https://jaexmachine.github.io/jaexmachine/"><b>Drag the black hole →</b></a></p>
+<a href="https://jae-hyun-portfolio.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Jae Hyun Tukushima. I turn messy data into tools people can use." /></a>
 
 <p align="center">
   <a href="https://github.com/jaexmachine/geoai-subsidence-forecaster"><img src="./assets/subsidence.svg" width="32%" alt="Coastal subsidence: mapping where Metro Manila is sinking. In progress." /></a>
