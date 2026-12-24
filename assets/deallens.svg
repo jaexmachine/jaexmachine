@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 220">
+  <rect width="216" height="220" rx="12" fill="#F4EEDF"/>
+  <path d="M20 100H196" stroke="#0B1C33" stroke-width="2"/>
+  <path fill="#0B1C33" d="M26 42h22v58h-22zM56 34h22v66h-22zM116 28h22v72h-22zM146 38h22v62h-22z"/>
+  <path fill="#E66B56" d="M86 68h22v32h-22z"/>
+  <circle cx="97" cy="54" r="5" fill="#E66B56"/>
+  <g fill="#0B1C33" font-family="Helvetica, Arial, sans-serif" font-size="13">
+    <text x="20" y="138" font-size="18" font-weight="700">DealLens</text>
+    <text x="20" y="162">Checking if a secondhand</text>
+    <text x="20" y="179">listing is a good deal</text>
+    <text x="20" y="204" font-size="12" font-weight="700">Chrome extension</text>
+  </g>
+</svg>
