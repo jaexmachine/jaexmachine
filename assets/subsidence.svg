@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 220">
+  <rect width="216" height="220" rx="12" fill="#E66B56"/>
+  <g fill="#0B1C33">
+    <path opacity=".15" d="M20 20h40v24h-40zM156 20h40v24h-40zM20 76h40v24h-40z"/>
+    <path opacity=".35" d="M65 20h40v24h-40zM20 48h40v24h-40zM156 76h40v24h-40z"/>
+    <path opacity=".6" d="M110 20h41v24h-41zM65 76h40v24h-40zM156 48h40v24h-40z"/>
+    <path d="M65 48h40v24h-40zM110 48h41v24h-41zM110 76h41v24h-41z"/>
+  </g>
+  <g fill="#0B1C33" font-family="Helvetica, Arial, sans-serif" font-size="13">
+    <text x="20" y="138" font-size="18" font-weight="700">Coastal subsidence</text>
+    <text x="20" y="162">Mapping where Metro</text>
+    <text x="20" y="179">Manila is sinking</text>
+    <text x="20" y="204" font-size="12" font-weight="700">In progress</text>
+  </g>
+</svg>
