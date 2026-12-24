@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 220">
+  <rect width="216" height="220" rx="12" fill="#1F4E5F"/>
+  <g fill="none" stroke="#F4EEDF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 28.8A36 36 0 1 1 90 28.8"/>
+    <path d="M85.2 42L90 28.8L76.2 26.4"/>
+  </g>
+  <rect x="94" y="46" width="34" height="24" rx="3" fill="#F4EEDF" opacity=".5"/>
+  <rect x="88" y="52" width="34" height="24" rx="3" fill="#E66B56"/>
+  <g fill="#F4EEDF" font-family="Helvetica, Arial, sans-serif" font-size="13">
+    <text x="20" y="138" font-size="18" font-weight="700">Recall Loop</text>
+    <text x="20" y="162">Helping you remember</text>
+    <text x="20" y="179">what you study</text>
+    <text x="20" y="204" font-size="12" font-weight="700">Study app</text>
+  </g>
+</svg>
