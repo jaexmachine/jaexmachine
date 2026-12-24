@@ -1,11 +1,11 @@
 <a href="https://jae-hyun-portfolio.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Jae Hyun Tukushima. I turn messy data into tools people can use." /></a>
 
 <p align="center">
-  <a href="https://jae-hyun-portfolio.vercel.app/"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="18" align="center" alt="" /> <b>Portfolio</b></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/jae-hyun-tukushima/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="18" align="center" alt="" /> <b>LinkedIn</b></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:18jaehyun05@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="18" align="center" alt="" /> <b>Email</b></a>
+  <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="18" align="absmiddle" alt="" />&nbsp;&nbsp;<a href="https://jae-hyun-portfolio.vercel.app/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="18" align="absmiddle" alt="" />&nbsp;&nbsp;<a href="https://www.linkedin.com/in/jae-hyun-tukushima/"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" height="18" align="absmiddle" alt="" />&nbsp;&nbsp;<a href="mailto:18jaehyun05@gmail.com"><b>Email</b></a>
 </p>
 
 <p align="center">
