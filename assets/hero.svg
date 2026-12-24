@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280">
+  <rect width="680" height="280" rx="12" fill="#0B1C33"/>
+  <g fill="#F4EEDF" opacity=".6"><circle cx="470" cy="34" r="1.2"/><circle cx="540" cy="82" r="1.6"/><circle cx="610" cy="40" r="1"/><circle cx="648" cy="104" r="1.4"/><circle cx="502" cy="112" r="1"/><circle cx="420" cy="24" r="1"/><circle cx="60" cy="262" r="1.3"/><circle cx="210" cy="266" r="1"/><circle cx="390" cy="264" r="1.4"/><circle cx="590" cy="265" r="1.2"/></g>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="36" y="64" fill="#F4EEDF" font-size="40" font-weight="700" letter-spacing="-1">Jae Hyun Tukushima</text>
+    <text x="36" y="94" fill="#B9C2CF" font-size="17">I turn messy data into tools people can use.</text>
+  </g>
+  <g fill="none" stroke="#F4EEDF" stroke-width="1.5">
+    <path opacity=".3"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 134L250 134C325 134 340 148 400 148S475 134 550 134L680 134;M0 134L370 134C445 134 460 148 520 148S595 134 670 134L680 134;M0 134L250 134C325 134 340 148 400 148S475 134 550 134L680 134"/></path>
+    <path opacity=".45"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 150L250 150C325 150 340 168 400 168S475 150 550 150L680 150;M0 150L370 150C445 150 460 168 520 168S595 150 670 150L680 150;M0 150L250 150C325 150 340 168 400 168S475 150 550 150L680 150"/></path>
+    <path stroke="#F2A48F" stroke-width="2"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 166L250 166C325 166 340 182 400 182S475 166 550 166L680 166;M0 166L370 166C445 166 460 182 520 182S595 166 670 166L680 166;M0 166L250 166C325 166 340 182 400 182S475 166 550 166L680 166"/></path>
+    <path stroke="#E66B56" stroke-width="2.5"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 182L250 182C325 182 340 189 400 189S475 182 550 182L680 182;M0 182L370 182C445 182 460 189 520 189S595 182 670 182L680 182;M0 182L250 182C325 182 340 189 400 189S475 182 550 182L680 182"/></path>
+    <path stroke="#E66B56" stroke-width="2.5"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 198L250 198C325 198 340 191 400 191S475 198 550 198L680 198;M0 198L370 198C445 198 460 191 520 191S595 198 670 198L680 198;M0 198L250 198C325 198 340 191 400 191S475 198 550 198L680 198"/></path>
+    <path stroke="#F2A48F" stroke-width="2"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 214L250 214C325 214 340 198 400 198S475 214 550 214L680 214;M0 214L370 214C445 214 460 198 520 198S595 214 670 214L680 214;M0 214L250 214C325 214 340 198 400 198S475 214 550 214L680 214"/></path>
+    <path opacity=".45"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 230L250 230C325 230 340 212 400 212S475 230 550 230L680 230;M0 230L370 230C445 230 460 212 520 212S595 230 670 230L680 230;M0 230L250 230C325 230 340 212 400 212S475 230 550 230L680 230"/></path>
+    <path opacity=".3"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 246L250 246C325 246 340 232 400 232S475 246 550 246L680 246;M0 246L370 246C445 246 460 232 520 232S595 246 670 246L680 246;M0 246L250 246C325 246 340 232 400 232S475 246 550 246L680 246"/></path>
+  </g>
+  <g transform="translate(400 190)">
+    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="400 190;520 190;400 190"/>
+    <g transform="rotate(-14)" fill="none" stroke="#E66B56" stroke-width="5">
+      <ellipse rx="44" ry="12"/>
+      <circle r="23" fill="#02050B" stroke="#F2A48F" stroke-width="2"/>
+      <path d="M44 0A44 12 0 0 1-44 0"/>
+    </g>
+  </g>
+</svg>
